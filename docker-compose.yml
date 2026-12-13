@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: customer_segmentation
+      POSTGRES_USER: customer_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "5433:5432"
+    volumes:
+      - customer_segmentation_data:/var/lib/postgresql/data
+
+volumes:
+  customer_segmentation_data:
+  
