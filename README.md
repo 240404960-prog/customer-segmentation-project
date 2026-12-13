@@ -40,9 +40,9 @@ docker compose up -d
 2. Install Dependencies
 pip install -r requirements.txt
 3. Run the Machine Learning Model
-python src/main.py
+python main.py
 4. Generate Visualizations
-python src/visualize.py
+python visualize.py
 Database
 The project uses PostgreSQL and includes two main tables:
 customers
